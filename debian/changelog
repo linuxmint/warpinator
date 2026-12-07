@@ -1,3 +1,15 @@
+warpinator (2.0.9) adrien; urgency=medium
+
+  [ Michael Webster ]
+  * interceptors.py: Limit the size of decompressed chunks
+  * warpinator-send.nemo_action: Simplify/speed-up visibility check
+  * Update .gitignore
+
+  [ Pedro Barbosa ]
+  * util.py: Fix TypeError when a received path cannot be resolved (#266)
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 07 Dec 2026 14:31:53 +0000
+
 warpinator (2.0.8) adrien; urgency=medium
 
   * l10n: Update translations
