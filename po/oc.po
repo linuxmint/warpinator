@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2025-11-21 13:15+0000\n"
-"PO-Revision-Date: 2025-11-21 21:37+0000\n"
+"PO-Revision-Date: 2026-11-26 20:18+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:00+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: oc\n"
 
 #: resources/group-code.ui:16 src/prefs.py:345
@@ -63,7 +63,7 @@ msgstr "Marcar aquesta machina coma preferida per la vista principala"
 
 #: resources/main-window.ui:570
 msgid "Clear inactive and completed operations"
-msgstr "Escafar las operacions inactivas e las acabdas"
+msgstr "Escafar las operacions inactivas e las acabadas"
 
 #: resources/main-window.ui:589
 msgid "Send files"
@@ -99,12 +99,12 @@ msgid ""
 "Is Warpinator running on any other computers on this network?  If so, make "
 "sure they are all using the same group code in preferences."
 msgstr ""
-"Warpinator es en execucion sus d’autres ordenadors d’aquesta ret ? S’es lo "
+"Warpinator es en execucion sus d’autres ordenadors d’aquesta ret ? S’es lo "
 "cas, asseguratz-vos qu’utilizan lo meteis còdi de grop dins las preferéncias."
 
 #: resources/main-window.ui:912
 msgid "Possible solutions:"
-msgstr "Solucions possiblas :"
+msgstr "Solucions possiblas :"
 
 #. Do not translate 'Warpinator'
 #: resources/main-window.ui:947
@@ -136,9 +136,9 @@ msgid ""
 "This folder is either inaccessible or forbidden to save files to.  Please "
 "select a new location in Preferences and ensure that it is accessible."
 msgstr ""
-"Aqueste dossièr es siá inaccessible o es interdich d’i enregistrar de "
-"fichièr. Mercés de seleccionar un emplaçament novèl dins Preferéncias e "
-"asseguratz-vos que siá accessible."
+"Aqueste dossièr es siá inaccessible o interdich d’i enregistrar de fichièr. "
+"Mercés de seleccionar un emplaçament novèl dins Preferéncias e de vos "
+"assegurar que siá accessible."
 
 #: resources/main-window.ui:1309
 msgid "Searching for other computers"
@@ -240,7 +240,7 @@ msgstr "Acceptar aquesta requèsta"
 
 #: resources/op-item.ui:305
 msgid "Refuse this request"
-msgstr "Refusar aqueste requèsta"
+msgstr "Refusar aquesta requèsta"
 
 #: resources/op-item.ui:320
 msgid "Cancel this request"
@@ -260,7 +260,7 @@ msgstr "Reprendre aquesta operacion"
 
 #: resources/op-item.ui:380
 msgid "Cancel this operation"
-msgstr "Anullar l'operacion"
+msgstr "Anullar aquesta operacion"
 
 #: resources/op-item.ui:395
 msgid "Remove this operation from the list"
@@ -276,7 +276,7 @@ msgstr "Copiar lo messatge"
 
 #: resources/prefs-window.ui:9
 msgid "Note on port numbers:"
-msgstr "Nòta sul numèro de pòrt :"
+msgstr "Nòta sul numèro de pòrt :"
 
 #. Do not translate 'Warpinator'
 #: resources/prefs-window.ui:24
@@ -383,7 +383,7 @@ msgstr "Mandadís de %d fichièrs a %s"
 #: src/notifications.py:209
 #, python-format
 msgid "Sending '%s' to %s"
-msgstr "Mandadís de « %s » a %s"
+msgstr "Mandadís de « %s » a %s"
 
 #: src/notifications.py:236
 #, python-format
@@ -452,7 +452,7 @@ msgid ""
 "Warning: This may have a negative impact on performance on some faster "
 "networks."
 msgstr ""
-"Avertiment : aquò pòt afectar negativament las performanças sus de rets "
+"Avertiment : aquò pòt afectar negativament las performanças sus de rets "
 "rapidas."
 
 #: src/prefs.py:318
@@ -475,7 +475,7 @@ msgstr "Requerir una aprovacion se de fichièrs seràn remplaçats"
 msgid ""
 "Display a notification when someone sends (or tries to send) you files"
 msgstr ""
-"Afichar una notifcacion quand qualqu’un vos envia (o ensaja de vos enviar) "
+"Afichar una notificacion quand qualqu’un vos envia (o ensaja de vos enviar) "
 "de fichièrs"
 
 #: src/prefs.py:343
@@ -494,7 +494,7 @@ msgstr "Automatic"
 #: src/prefs.py:435
 #, python-format
 msgid "%s - not found"
-msgstr "%s – pas trobat"
+msgstr "%s – non trobat"
 
 #: src/prefs.py:437
 msgid "Network interface to use"
@@ -571,7 +571,7 @@ msgstr "Apondre"
 
 #: src/util.py:350
 msgid "Select file(s) to send"
-msgstr "Seleccionatz lo(s) fichièrs(s) d’enviar"
+msgstr "Seleccionar lo(s) fichièr(s) d’enviar"
 
 #: src/util.py:721
 msgid "A few seconds remaining"
@@ -644,7 +644,7 @@ msgstr "Transferiment anullat per %s"
 #: src/warpinator.py:186
 #, python-format
 msgid "File '%s' not found"
-msgstr "Fichièr « %s » pas trobat"
+msgstr "Fichièr « %s » non trobat"
 
 #: src/warpinator.py:188
 msgid "Some files not found"
@@ -793,7 +793,7 @@ msgstr "Mandar a totes"
 
 #: data/warpinator-send.nemo_action.in:4
 msgid "Send with Warpinator"
-msgstr "Enviat amb Warpinator"
+msgstr "Enviar amb Warpinator"
 
 #: data/warpinator-send.nemo_action.in:5
 msgid "Send a file to someone using Warpinator"
@@ -801,7 +801,7 @@ msgstr "Enviar un fichièr a qualqu’un amb Warpinator"
 
 #: data/org.x.warpinator.policy.in.in:12
 msgid "Open a firewall port for Warpinator"
-msgstr "Dobrissètz un pòrt del para-fuòc per Warpinator"
+msgstr "Dobrir un pòrt del para-fuòc per Warpinator"
 
 #: data/org.x.warpinator.policy.in.in:13
 msgid "To modify firewall settings, you need to authenticate."
@@ -827,7 +827,7 @@ msgstr ""
 
 #: data/org.x.Warpinator.appdata.xml.in.in:14
 msgid "Features:"
-msgstr "Foncionalitats :"
+msgstr "Foncionalitats :"
 
 #: data/org.x.Warpinator.appdata.xml.in.in:16
 msgid "An easy-to-use graphical interface."

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2025-11-21 13:15+0000\n"
-"PO-Revision-Date: 2024-12-02 23:22+0000\n"
+"PO-Revision-Date: 2026-12-03 17:19+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:00+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: resources/group-code.ui:16 src/prefs.py:345
 msgid "Group Code"
@@ -50,7 +50,7 @@ msgstr "Saugi veiksena išjungta"
 
 #: resources/main-window.ui:175
 msgid "Download folder not secure"
-msgstr ""
+msgstr "Atsiuntimo aplankas nėra saugus"
 
 #: resources/main-window.ui:340
 msgid "No matching results"
@@ -89,6 +89,8 @@ msgid ""
 "Check your firewall rules.  The port numbers can be changed.  See "
 "preferences for more details."
 msgstr ""
+"Patikrinkite užkardos taisykles. Prievado numerius galima keisti. Išsamesnei "
+"informacijai žiūrėkite nuostatas."
 
 #. Do not translate 'Warpinator'
 #: resources/main-window.ui:894
@@ -106,15 +108,15 @@ msgstr "Galimi sprendimai:"
 #. Do not translate 'Warpinator'
 #: resources/main-window.ui:947
 msgid "Warpinator is also available on:"
-msgstr ""
+msgstr "Programa Warpinator taip pat yra prieinama šioms platformoms:"
 
 #: resources/main-window.ui:962
 msgid "Android"
-msgstr ""
+msgstr "„Android“"
 
 #: resources/main-window.ui:978 resources/main-window.ui:993
 msgid "Windows"
-msgstr ""
+msgstr "„Windows“"
 
 #: resources/main-window.ui:1067
 msgid "Initializing, please wait..."
@@ -133,6 +135,8 @@ msgid ""
 "This folder is either inaccessible or forbidden to save files to.  Please "
 "select a new location in Preferences and ensure that it is accessible."
 msgstr ""
+"Šis aplankas yra arba nepasiekiamas, arba į jį draudžiama rašyti failus. "
+"Pasirinkite nuostatose naują vietą ir įsitikinkite, kad ji yra pasiekiama."
 
 #: resources/main-window.ui:1309
 msgid "Searching for other computers"
@@ -149,6 +153,8 @@ msgstr "Reikia paleisti iš naujo"
 #: resources/main-window.ui:1457
 msgid "Warpinator needs to restart before the new save directory can be used"
 msgstr ""
+"Prieš naudojant naują įrašymo katalogą, programa Warpinator turi būti "
+"paleista iš naujo"
 
 #: resources/main-window.ui:1467
 msgid "Restart"
@@ -156,7 +162,7 @@ msgstr "Paleisti iš naujo"
 
 #: resources/main-window.ui:1537
 msgid "Disk Full"
-msgstr ""
+msgstr "Diskas pilnas"
 
 #: resources/main-window.ui:1574
 msgid ""
@@ -164,10 +170,13 @@ msgid ""
 "delete some files, decrease the minimum free space in preferences or choose "
 "a new location."
 msgstr ""
+"Įrašymo vietoje nepakanka laisvos vietos. Turite ištrinti kai kuriuos "
+"failus, sumažinti nuostatose minimalios laisvos vietos kiekį arba pasirinkti "
+"naują vietą."
 
 #: resources/main-window.ui:1591
 msgid "Empty trash"
-msgstr ""
+msgstr "Išvalyti šiukšlinę"
 
 #: resources/main-window.ui:1605 src/warpinator.py:610 src/warpinator.py:1747
 msgid "Open save folder"
@@ -175,7 +184,7 @@ msgstr "Atverti įrašymo vietą"
 
 #: resources/main-window.ui:1618
 msgid "Examine disk usage"
-msgstr ""
+msgstr "Ištirti disko naudojimą"
 
 #: resources/main-window.ui:1671 src/util.py:832
 #: data/org.x.Warpinator.desktop.in.in:5
@@ -185,31 +194,31 @@ msgstr "Siųsti ir gauti failus per tinklą"
 #. manual-connect dialog: first main section header (bold, big)
 #: resources/manual-connect.ui:22
 msgid "On this computer:"
-msgstr ""
+msgstr "Šiame kompiuteryje:"
 
 #. The user enters an IP address and port in an entry below this
 #: resources/manual-connect.ui:38
 msgid "Enter the address of the device you want to connect to"
-msgstr ""
+msgstr "Įveskite įrenginio, prie kurio norite prisijungti, adresą"
 
 #: resources/manual-connect.ui:70
 msgid "Connect"
-msgstr ""
+msgstr "Prisijungti"
 
 #. manual-connect dialog: second main section header (bold, big)
 #: resources/manual-connect.ui:134
 msgid "Alternatively, on the other device:"
-msgstr ""
+msgstr "Priešingu atveju, naudodami kitą įrenginį:"
 
 #. A qr code is displayed below this
 #: resources/manual-connect.ui:150
 msgid "Scan this QR code"
-msgstr ""
+msgstr "Nuskenuokite šį QR kodą"
 
 #. The user's ip address and port are displayed here
 #: resources/manual-connect.ui:198
 msgid "Or connect to the address below"
-msgstr ""
+msgstr "Arba prisijunkite prie žemiau nurodyto adreso"
 
 #: resources/op-item.ui:146
 msgid "Awaiting approval"
@@ -261,7 +270,7 @@ msgstr "Atverti vidinį aplanką"
 
 #: resources/op-item.ui:425
 msgid "Copy message"
-msgstr ""
+msgstr "Kopijuoti žinutę"
 
 #: resources/prefs-window.ui:9
 msgid "Note on port numbers:"
@@ -314,7 +323,7 @@ msgstr "Perdavimas užbaigtas"
 #: src/notifications.py:96
 #, python-format
 msgid "The transfer to %s has finished, but with errors"
-msgstr ""
+msgstr "Perdavimas į %s užbaigtas, bet su klaidomis"
 
 #: src/notifications.py:98
 #, python-format
@@ -324,7 +333,7 @@ msgstr "Perdavimas į %s sėkmingai užbaigtas"
 #: src/notifications.py:101
 #, python-format
 msgid "The transfer from %s has finished, but with errors"
-msgstr ""
+msgstr "Perdavimas iš %s užbaigtas, bet su klaidomis"
 
 #: src/notifications.py:103
 #, python-format
@@ -333,7 +342,7 @@ msgstr "Perdavimas iš %s sėkmingai užbaigtas"
 
 #: src/notifications.py:137 src/warpinator.py:181 src/warpinator.py:184
 msgid "Transfer failed"
-msgstr "Perdavimas nepavyko"
+msgstr "Perdavimas patyrė nesėkmę"
 
 #: src/notifications.py:140
 #, python-format
@@ -361,26 +370,26 @@ msgstr "Gaunamojo perdavimo iš %s buvo atsisakyta"
 
 #: src/notifications.py:204
 msgid "Sending files"
-msgstr ""
+msgstr "Siunčiami failai"
 
 #: src/notifications.py:207
 #, python-format
 msgid "Sending %d files to %s"
-msgstr ""
+msgstr "Siunčiami %d failai(-ų) į %s"
 
 #: src/notifications.py:209
 #, python-format
 msgid "Sending '%s' to %s"
-msgstr ""
+msgstr "Siunčiamas  „%s“ į %s"
 
 #: src/notifications.py:236
 #, python-format
 msgid "New message from %s"
-msgstr ""
+msgstr "Nauja žinutė iš %s"
 
 #: src/notifications.py:241
 msgid "Copy"
-msgstr ""
+msgstr "Kopijuoti"
 
 #: src/ops.py:53
 #, python-format
@@ -407,7 +416,7 @@ msgstr[2] "%d failų"
 
 #: src/ops.py:292
 msgid "Text message"
-msgstr ""
+msgstr "Tekstinė žinutė"
 
 #: src/prefs.py:276
 msgid "Warpinator Preferences"
@@ -415,7 +424,7 @@ msgstr "Warpinator nuostatos"
 
 #: src/prefs.py:293
 msgid "General"
-msgstr ""
+msgstr "Bendros"
 
 #: src/prefs.py:295
 msgid "Desktop"
@@ -435,13 +444,15 @@ msgstr "Paleisti automatiškai"
 
 #: src/prefs.py:313
 msgid "Use compression when possible."
-msgstr ""
+msgstr "Kai įmanoma, naudoti glaudinimą."
 
 #: src/prefs.py:315
 msgid ""
 "Warning: This may have a negative impact on performance on some faster "
 "networks."
 msgstr ""
+"Įspėjimas: Tai gali turėti neigiamą poveikį našumui kai kuriuose "
+"greitesniuose tinkluose."
 
 #: src/prefs.py:318
 msgid "Location for received files"
@@ -449,7 +460,7 @@ msgstr "Vieta gautiems failams"
 
 #: src/prefs.py:323
 msgid "Reserved free space"
-msgstr ""
+msgstr "Rezervuota laisva vieta"
 
 #: src/prefs.py:328
 msgid "Require approval before accepting files"
@@ -466,7 +477,7 @@ msgstr "Rodyti pranešimą, kai kas nors siunčia (ar bando siųsti) jums failus
 
 #: src/prefs.py:343
 msgid "Connection"
-msgstr ""
+msgstr "Ryšys"
 
 #: src/prefs.py:353
 msgid "Network"
@@ -474,17 +485,17 @@ msgstr "Tinklas"
 
 #: src/prefs.py:356
 msgid "Automatic"
-msgstr ""
+msgstr "Automatiškai"
 
 #. translation: combobox item shown when a previosuly set interface can no longer be found - 'wlan0 - not found'
 #: src/prefs.py:435
 #, python-format
 msgid "%s - not found"
-msgstr ""
+msgstr "%s – nerasta"
 
 #: src/prefs.py:437
 msgid "Network interface to use"
-msgstr ""
+msgstr "Naudojama tinklo sąsaja"
 
 #: src/prefs.py:445
 msgid "Incoming port for transfers"
@@ -492,11 +503,11 @@ msgstr "Perdavimų gaunamasis prievadas"
 
 #: src/prefs.py:452
 msgid "Incoming port for registration"
-msgstr ""
+msgstr "Gaunamasis prievadas, skirtas registracijai"
 
 #: src/prefs.py:467
 msgid "Apply network changes"
-msgstr ""
+msgstr "Taikyti tinklo pakeitimus"
 
 #: src/prefs.py:476
 msgid "Update firewall rules"
@@ -507,10 +518,13 @@ msgid ""
 "Any port numbers will work for the application, but using the same ports for "
 "all computers can make it simpler to add firewall exceptions if necessary."
 msgstr ""
+"Programoje gali būti naudojami bet kokie prievado numeriai, bet tų pačių "
+"prievadų naudojimas visuose kompiuteriuose gali palengvinti išimčių "
+"užkardoje pridėjimą, jei tai būtina."
 
 #: src/prefs.py:564
 msgid "Only available in secure mode."
-msgstr ""
+msgstr "Prieinama tik saugioje veiksenoje."
 
 #: src/prefs.py:641
 msgid "A group code is required."
@@ -518,21 +532,23 @@ msgstr "Reikalingas grupės kodas."
 
 #: src/prefs.py:646
 msgid "The group code is too short."
-msgstr ""
+msgstr "Grupės kodas per trumpas"
 
 #: src/prefs.py:680
 msgid "ON"
-msgstr ""
+msgstr "ĮJUNGTA"
 
 #: src/prefs.py:681
 msgid "All options are unlocked."
-msgstr ""
+msgstr "Visos parinktys atrakintos."
 
 #: src/prefs.py:684
 msgid ""
 "You must set a custom group code to run in secure mode. Some options are "
 "currently disabled."
 msgstr ""
+"Norėdami paleisti programą saugioje veiksenoje, privalote nustatyti tinkintą "
+"grupės kodą. Šiuo metu kai kurios parinktys išjungtos."
 
 #: src/remote.py:666 src/remote.py:670
 msgid "Connection has been lost"
@@ -548,7 +564,7 @@ msgstr "Atsisakyti"
 
 #: src/util.py:328
 msgid "Add"
-msgstr ""
+msgstr "Pridėti"
 
 #: src/util.py:350
 msgid "Select file(s) to send"
@@ -640,7 +656,7 @@ msgstr "Užbaigta"
 
 #: src/warpinator.py:217
 msgid "Completed, but with errors"
-msgstr ""
+msgstr "Užbaigta, bet su klaidomis"
 
 #: src/warpinator.py:385 src/warpinator.py:1152
 msgid "Connecting"
@@ -676,11 +692,11 @@ msgstr[2] "%d naujų gaunamųjų perdavimų"
 
 #: src/warpinator.py:583 src/warpinator.py:1801
 msgid "Favorites"
-msgstr ""
+msgstr "Mėgstami"
 
 #: src/warpinator.py:588 src/warpinator.py:1806
 msgid "Recents"
-msgstr ""
+msgstr "Paskiausiai naudoti"
 
 #: src/warpinator.py:595 src/warpinator.py:1815
 msgid "Browse..."
@@ -688,11 +704,11 @@ msgstr "Naršyti..."
 
 #: src/warpinator.py:616
 msgid "Connect manually"
-msgstr ""
+msgstr "Prisijungti rankiniu būdu"
 
 #: src/warpinator.py:621
 msgid "Restart service"
-msgstr ""
+msgstr "Paleisti tarnybą iš naujo"
 
 #: src/warpinator.py:628 data/org.x.Warpinator.appdata.xml.in.in:57
 msgid "Preferences"
@@ -716,6 +732,8 @@ msgid ""
 "Warpinator is running with limited functionality, and will exit in %d "
 "minute. To enable Secure Mode, set a unique group code."
 msgstr ""
+"Warpinator veikia ribotu funkcionalumu ir po %d min. išsijungs. Norėdami "
+"įjungti saugią veikseną, nustatykite išskirtinį grupės kodą."
 
 #: src/warpinator.py:859
 #, python-format
@@ -723,21 +741,23 @@ msgid ""
 "Warpinator is running with limited functionality, and will exit in %d "
 "minutes. To enable Secure Mode, set a unique group code."
 msgstr ""
+"Warpinator veikia ribotu funkcionalumu ir po %d min. išsijungs. Norėdami "
+"įjungti saugią veikseną, nustatykite išskirtinį grupės kodą."
 
 #: src/warpinator.py:920
 #, python-format
 msgid "Not enough disk space remaining to receive files (%s is reserved)."
-msgstr ""
+msgstr "Nepakanka vietos diske, kad būtų gauti failai (%s yra rezervuota)."
 
 #: src/warpinator.py:1001
 #, python-format
 msgid "Waiting for %d operation to complete"
-msgstr ""
+msgstr "Laukiama, kol bus užbaigta %d operacija"
 
 #: src/warpinator.py:1002
 #, python-format
 msgid "Waiting for %d operations to complete"
-msgstr ""
+msgstr "Laukiama, kol bus užbaigtos %d operacijos(-ų)"
 
 #: src/warpinator.py:1128
 msgid "Offline"
@@ -753,31 +773,31 @@ msgstr "Laukiama abipusio ryšio"
 
 #: src/warpinator.py:1246
 msgid "Manual connection"
-msgstr ""
+msgstr "Rankinis ryšys"
 
 #: src/warpinator.py:1321
 msgid "Or connect to one of the addresses below:"
-msgstr ""
+msgstr "Arba prisijunkite prie vieno iš žemiau nurodytų adresų:"
 
 #: src/warpinator.py:1323
 msgid "Or connect to the address below:"
-msgstr ""
+msgstr "Arba prisijunkite prie žemiau nurodyto adreso:"
 
 #: src/warpinator.py:1341
 msgid "Connecting..."
-msgstr ""
+msgstr "Jungiamasi..."
 
 #: src/warpinator.py:1784
 msgid "Send to all"
-msgstr ""
+msgstr "Siųsti visiems"
 
 #: data/warpinator-send.nemo_action.in:4
 msgid "Send with Warpinator"
-msgstr ""
+msgstr "Siųsti naudojant Warpinator"
 
 #: data/warpinator-send.nemo_action.in:5
 msgid "Send a file to someone using Warpinator"
-msgstr ""
+msgstr "Siųsti failą žmogui, naudojančiam Warpinator"
 
 #: data/org.x.warpinator.policy.in.in:12
 msgid "Open a firewall port for Warpinator"
@@ -794,57 +814,64 @@ msgstr "Warpinator"
 
 #: data/org.x.Warpinator.appdata.xml.in.in:11
 msgid "Share files on your network"
-msgstr ""
+msgstr "Bendrinti failus tinkle"
 
 #: data/org.x.Warpinator.appdata.xml.in.in:13
 msgid ""
 "Warpinator allows you to easily connect multiple computers on a local area "
 "network and exchange files quickly and securely."
 msgstr ""
+"Warpinator leidžia lengvai prisijungti prie kompiuterių vietiniame tinkle ir "
+"greitai bei saugiai apsikeisti failais."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:14
 msgid "Features:"
-msgstr ""
+msgstr "Ypatybės:"
 
 #: data/org.x.Warpinator.appdata.xml.in.in:16
 msgid "An easy-to-use graphical interface."
-msgstr ""
+msgstr "Lengvai naudojama grafinė sąsaja."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:17
 msgid "Automatic discovery of devices on your network."
-msgstr ""
+msgstr "Automatinis įrenginių, esančių jūsų tinkle, atradimas."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:18
 msgid "Fully secure and encrypted connections between devices."
-msgstr ""
+msgstr "Visiškai saugūs ir šifruoti ryšiai tarp įrenginių."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:19
 msgid "Multiple simultaneous transfers."
-msgstr ""
+msgstr "Galimybė vienu metu atlikti keletą failų perdavimų."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:20
 msgid "Optional data compression."
-msgstr ""
+msgstr "Pasirinktinis duomenų glaudinimas."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:21
 msgid ""
 "Grouping of devices using a shared key, with multiple groups possible on the "
 "same network."
 msgstr ""
+"Įrenginių grupavimas naudojant bendrą raktą su galimybe tame pačiame tinkle "
+"naudoti daug grupių."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:22
 msgid "Manual connections for restricted network environments."
-msgstr ""
+msgstr "Rankinis ryšys, skirtas apribotoms tinklo aplinkoms."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:45
 msgid "The main view showing connected devices and their status"
 msgstr ""
+"Pagrindinis rodinys atvaizduojantis prijungtus įrenginius ir jų būseną"
 
 #: data/org.x.Warpinator.appdata.xml.in.in:49
 msgid ""
 "Individual connection page showing individual incoming or outgoing transfers"
 msgstr ""
+"Atskiras ryšio puslapis, rodantis atskirus gaunamuosius ir siunčiamuosius "
+"perdavimus."
 
 #: data/org.x.Warpinator.appdata.xml.in.in:53
 msgid "Manual connection dialog"
-msgstr ""
+msgstr "Rankinio ryšio dialogas"
