@@ -98,7 +98,11 @@ class NetworkMonitor(GObject.Object):
             if iname == "lo":
                 continue
 
-            iface = netifaces.ifaddresses(iname)
+            try:
+                iface = netifaces.ifaddresses(iname)
+            except ValueError as e:
+                logging.debug("NetworkMonitor: skipping unreadable interface '%s': %s", iname, e)
+                continue
 
             try:
                 ip4 = iface[netifaces.AF_INET][0]
